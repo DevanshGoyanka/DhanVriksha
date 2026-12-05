@@ -79,7 +79,7 @@ export default function Header() {
   return (
     <>
       <TopBar />
-      <header className={`header${scrolled ? ' header--scrolled' : ''}`}>
+      <header className={`header${location.pathname === '/' ? ' header--home' : ''}${scrolled ? ' header--scrolled' : ''}`}>
         <div className="container header__inner">
           <Logo />
           <button

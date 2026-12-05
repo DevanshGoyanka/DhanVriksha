@@ -101,18 +101,19 @@ export function CoinStacks() {
           <stop offset="0" stopColor="#b6ec5c" />
           <stop offset="1" stopColor="#3f9a22" />
         </linearGradient>
-        <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+        <radialGradient id="soil" cx="0.5" cy="0.35" r="0.6">
           <stop offset="0" stopColor="#4a3320" />
-          <stop offset="1" stopColor="#24170d" />
-        </linearGradient>
+          <stop offset="0.6" stopColor="#2c1d10" stopOpacity="0.9" />
+          <stop offset="1" stopColor="#1b120a" stopOpacity="0" />
+        </radialGradient>
       </defs>
-      <path d="M0 330 Q120 300 260 312 T520 300 L520 360 L0 360 Z" fill="url(#soil)" />
+      <ellipse cx="270" cy="334" rx="290" ry="34" fill="url(#soil)" />
       {stacks.map((s, i) => (
         <Stack key={i} x={14 + i * 100} coins={s.coins} base={base - i * 4} sprout={s.sprout} />
       ))}
-      <path d="M0 340 Q140 318 270 330 T520 322 L520 360 L0 360 Z" fill="url(#soil)" opacity="0.9" />
-      {Array.from({ length: 60 }, (_, i) => (
-        <circle key={i} cx={(i * 53) % 520} cy={330 + ((i * 17) % 28)} r={1 + (i % 3) * 0.6} fill="#6b4c2e" opacity="0.8" />
+      <ellipse cx="260" cy="342" rx="250" ry="20" fill="url(#soil)" />
+      {Array.from({ length: 48 }, (_, i) => (
+        <circle key={i} cx={60 + ((i * 53) % 420)} cy={330 + ((i * 17) % 18)} r={1 + (i % 3) * 0.6} fill="#6b4c2e" opacity="0.7" />
       ))}
     </svg>
   )
