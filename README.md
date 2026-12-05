@@ -39,7 +39,16 @@ The form sends email through [Web3Forms](https://web3forms.com), which is free a
 
 Without a key, the form opens WhatsApp with the message already filled in.
 
-## Deploy on Cloudflare Pages (free)
+## Test and live deployments (current setup)
+
+The site runs on the Cloudflare Pages project `dhanvriksha`, deployed with Wrangler (`npx wrangler login` once per computer).
+
+| | Link | Command |
+|---|---|---|
+| Test / review | https://staging.dhanvriksha.pages.dev (hidden from search engines) | `npm run deploy:staging` |
+| Live | https://dhanvriksha.pages.dev, then the custom domain | `SITE_URL=https://yourdomain npm run deploy:prod` |
+
+## Alternative: deploy from Git on Cloudflare Pages (free)
 
 1. Go to Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git, then pick this repository.
 2. Build settings:
