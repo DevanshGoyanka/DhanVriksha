@@ -63,3 +63,9 @@ The site runs on the Cloudflare Pages project `dhanvriksha`, deployed with Wrang
 5. Add your domain under Custom domains.
 
 Page routes work automatically, because Cloudflare Pages serves `index.html` for every path when there is no `404.html`. Security and cache headers are set in `public/_headers`.
+
+## Images
+
+- Hero artwork (tree, growth bars, coin stacks), About frame and leaves, and the logo tree come from the client's reference design. "LLP" in the hero lettering is built from the design's own letters.
+- About photo: [Insurance Agent Sitting Next to Smiling Clients](https://www.pexels.com/photo/insurance-agent-sitting-next-to-smiling-clients-8441861/) by Kampus Production on Pexels (free to use under the Pexels licence), placed inside the reference's gold frame.
+- For the sharpest result on large screens, replace these with the original high-resolution artwork when available.

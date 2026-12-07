@@ -116,16 +116,17 @@ export default function Home() {
           text sits where the reference put it; smaller screens stack text, then picture. */}
       <section className="about-home">
         <div className="about-home__copy">
-          <h2 className="about-home__title">About <span className="about-home__name">{site.name}</span></h2>
+          <h2 className="about-home__title">About <span className="text-green">DhanVriksha</span></h2>
           <Ornament />
           <p>
-            We believe in building lasting wealth through trusted advice, innovative solutions and a customer-first approach.
+            At {site.name}, we believe in building lasting wealth through trusted advice, innovative solutions and a
+            customer-first approach.
           </p>
           <Link to="/about" className="btn btn--green">
             Learn More <ArrowRight size={18} aria-hidden />
           </Link>
         </div>
-        <div className="about-home__photo" role="img" aria-label="Hands holding a young tree growing in soil" />
+        <div className="about-home__photo" role="img" aria-label="Financial advisor shaking hands with a smiling senior couple over their documents" />
       </section>
 
       {/* SERVICES */}
