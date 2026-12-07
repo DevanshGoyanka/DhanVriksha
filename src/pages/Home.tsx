@@ -19,7 +19,7 @@ import {
   Building,
 } from 'lucide-react'
 import { CtaBand, SectionHead, Seo } from '../components/common'
-import { CoinStacks, HeroEmblem, SaplingArt } from '../components/HeroArt'
+import { SaplingArt } from '../components/HeroArt'
 import { services } from '../data/services'
 import { site } from '../data/site'
 
@@ -78,29 +78,26 @@ export default function Home() {
 
       {/* HERO */}
       <section className="hero">
-        <div className="hero__bokeh" aria-hidden />
-        <div className="container hero__inner">
-          <div className="hero__left">
-            <HeroEmblem />
-          </div>
-          <div className="hero__right">
+        {/* Artwork from the reference design: golden tree, growth bars and coin stacks.
+            Desktop uses the full band as background; phones use the two halves stacked. */}
+        <div className="hero__art" role="img" aria-label="DhanVriksha Financial Services: golden tree with growth bars. Growing Wealth. Securing Futures." />
+        <div className="hero__m-emblem" role="img" aria-label="DhanVriksha Financial Services: golden tree with growth bars. Growing Wealth. Securing Futures." />
+        <div className="hero__inner">
+          <div className="hero__copy">
             <h1 className="hero__title">
               <span>Your Financial Growth</span>
               <br />
               <span>Our <em>Commitment</em></span>
             </h1>
-            <p className="hero__lead">Smart financial solutions for a prosperous tomorrow: tax, compliance, investments and protection, all in one place.</p>
+            <p className="hero__lead">Smart Financial Solutions for a Prosperous Tomorrow</p>
             <div className="hero__actions">
               <Link to="/contact" className="btn btn--gold btn--lg">
                 Get Started <span className="btn__arrow"><ArrowRight size={18} aria-hidden /></span>
               </Link>
-              <Link to="/services" className="btn btn--ghost-light btn--lg">
-                Explore Services
-              </Link>
             </div>
-            <CoinStacks />
           </div>
         </div>
+        <div className="hero__m-coins" aria-hidden />
       </section>
 
       {/* PILLARS */}

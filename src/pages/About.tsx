@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { ArrowRight, Eye, Scale, Sprout, Target } from 'lucide-react'
 import { CtaBand, PageHero, SectionHead, Seo } from '../components/common'
-import TreeMark from '../components/TreeMark'
+import treeLogo from '../assets/tree-logo.png'
 import { services } from '../data/services'
 import { site } from '../data/site'
 
@@ -39,7 +39,7 @@ export default function About() {
             </p>
           </div>
           <aside className="about-page__card">
-            <TreeMark className="about-page__mark" title="" />
+            <img className="about-page__mark" src={treeLogo} alt="" width={126} height={114} />
             <p className="about-page__quote">“Small steps, taken consistently, grow into lasting wealth.”</p>
             <p className="about-page__tag">{site.tagline}</p>
           </aside>
