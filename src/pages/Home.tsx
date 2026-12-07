@@ -79,8 +79,8 @@ export default function Home() {
       <section className="hero">
         {/* Artwork from the reference design: golden tree, growth bars and coin stacks.
             Desktop uses the full band as background; phones use the two halves stacked. */}
-        <div className="hero__art" role="img" aria-label="DhanVriksha Financial Services: golden tree with growth bars. Growing Wealth. Securing Futures." />
-        <div className="hero__m-emblem" role="img" aria-label="DhanVriksha Financial Services: golden tree with growth bars. Growing Wealth. Securing Futures." />
+        <div className="hero__art" role="img" aria-label="DhanVriksha Financial Services LLP: golden tree with growth bars. Growing Wealth. Securing Futures." />
+        <div className="hero__m-emblem" role="img" aria-label="DhanVriksha Financial Services LLP: golden tree with growth bars. Growing Wealth. Securing Futures." />
         <div className="hero__inner">
           <div className="hero__copy">
             <h1 className="hero__title">
@@ -116,11 +116,10 @@ export default function Home() {
           text sits where the reference put it; smaller screens stack text, then picture. */}
       <section className="about-home">
         <div className="about-home__copy">
-          <h2 className="about-home__title">About <span className="text-green">DhanVriksha</span></h2>
+          <h2 className="about-home__title">About <span className="about-home__name">{site.name}</span></h2>
           <Ornament />
           <p>
-            At {site.name}, we believe in building lasting wealth through trusted advice, innovative solutions and a
-            customer-first approach.
+            We believe in building lasting wealth through trusted advice, innovative solutions and a customer-first approach.
           </p>
           <Link to="/about" className="btn btn--green">
             Learn More <ArrowRight size={18} aria-hidden />

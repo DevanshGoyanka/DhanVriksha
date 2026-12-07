@@ -1,4 +1,4 @@
-# DhanVriksha Financial Services: Website
+# DhanVriksha Financial Services LLP: Website
 
 Website for DhanVriksha Financial Services LLP, Akola: mutual funds, insurance, loans and fixed deposits.
 

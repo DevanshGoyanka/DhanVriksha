@@ -46,7 +46,7 @@ export function ServiceDetail() {
   const svc = findService(slug)
   if (!svc) return <NotFound />
   const others = services.filter((s) => s.slug !== svc.slug)
-  const waText = `Hello DhanVriksha, I would like to know more about your ${svc.title} services.`
+  const waText = `Hello DhanVriksha Financial Services LLP, I would like to know more about your ${svc.title} services.`
 
   return (
     <>

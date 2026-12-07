@@ -7,7 +7,7 @@ export default function Logo({ tone = 'dark' }: { tone?: 'dark' | 'light' }) {
       <img className="logo__mark" src={treeLogo} alt="" width={126} height={114} />
       <span className="logo__text">
         <span className="logo__name">DhanVriksha</span>
-        <span className="logo__sub">Financial Services</span>
+        <span className="logo__sub">Financial Services LLP</span>
       </span>
     </Link>
   )

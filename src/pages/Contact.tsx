@@ -30,7 +30,7 @@ export default function Contact() {
     const message = String(data.get('message') ?? '').trim()
 
     if (!FORM_KEY) {
-      const text = `Hello DhanVriksha,\nName: ${name}\nPhone: ${phone}${email ? `\nEmail: ${email}` : ''}${service ? `\nService: ${service}` : ''}\n\n${message}`
+      const text = `Hello DhanVriksha Financial Services LLP,\nName: ${name}\nPhone: ${phone}${email ? `\nEmail: ${email}` : ''}${service ? `\nService: ${service}` : ''}\n\n${message}`
       window.open(whatsappLink(text), '_blank', 'noopener,noreferrer')
       setStatus({ kind: 'sent' })
       form.reset()
@@ -45,7 +45,7 @@ export default function Contact() {
         body: JSON.stringify({
           access_key: FORM_KEY,
           subject: `Website enquiry${service ? `: ${service}` : ''} from ${name}`,
-          from_name: 'DhanVriksha Website',
+          from_name: 'DhanVriksha Financial Services LLP Website',
           name,
           phone,
           email,

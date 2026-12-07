@@ -3,7 +3,6 @@
 
 export const site = {
   name: 'DhanVriksha Financial Services LLP',
-  shortName: 'DhanVriksha',
   tagline: 'Growing Wealth. Securing Futures.',
   phones: ['+91 98608 89996', '+91 98234 56722'],
   phoneLinks: ['+919860889996', '+919823456722'],
@@ -27,7 +26,7 @@ export const site = {
 
 export const fullAddress = `${site.address.line1}, ${site.address.line2}, ${site.address.city}, ${site.address.state}, ${site.address.country}`
 
-export const whatsappLink = (text = 'Hello DhanVriksha, I would like to know more about your services.') =>
+export const whatsappLink = (text = 'Hello DhanVriksha Financial Services LLP, I would like to know more about your services.') =>
   `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`
 
 export const mapEmbedSrc = `https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`
