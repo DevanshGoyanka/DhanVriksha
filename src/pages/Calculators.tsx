@@ -243,7 +243,7 @@ export default function Calculators() {
   const View = VIEWS[meta.key]
   return (
     <>
-      <Seo title={`${meta.label} Calculator`} description={`Free ${meta.label} calculator from DhanVriksha Financial Services. ${meta.blurb}`} />
+      <Seo title={`${meta.label} Calculator`} description={`Free ${meta.label} calculator from DhanVriksha Financial Services LLP. ${meta.blurb}`} />
       <PageHero eyebrow="Plan with numbers" title="Financial Calculators" crumbs={[{ label: 'Calculators' }]}>
         Quick, simple estimates to help you plan. For advice on your own situation, talk to us.
       </PageHero>

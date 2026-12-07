@@ -33,7 +33,7 @@ export default function About() {
               On those roots, your wealth can grow through disciplined saving and investing towards clear goals.
             </p>
             <p>
-              At DhanVriksha Financial Services, we bring these together under one roof. Whether you are a salaried employee filing your
+              At {site.name}, we bring these together under one roof. Whether you are a salaried employee filing your
               return, a trader managing GST, a business preparing for an audit, or a family saving for the future, we give you the same care:
               clear explanations, careful work and timely follow-up.
             </p>

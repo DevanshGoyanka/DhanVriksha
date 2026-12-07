@@ -4,7 +4,7 @@ import { ArrowRight, Phone } from 'lucide-react'
 import { site, whatsappLink } from '../data/site'
 import { WhatsAppIcon } from './WhatsAppButton'
 
-const BASE_TITLE = 'DhanVriksha Financial Services'
+const BASE_TITLE = 'DhanVriksha Financial Services LLP'
 
 function setMeta(selector: string, value: string) {
   document.head.querySelector(selector)?.setAttribute('content', value)

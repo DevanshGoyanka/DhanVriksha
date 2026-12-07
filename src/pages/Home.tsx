@@ -74,7 +74,7 @@ const steps = [
 export default function Home() {
   return (
     <>
-      <Seo description="DhanVriksha Financial Services, Akola: income tax returns, GST, audit, mutual funds, insurance, loans and fixed deposits. Growing wealth. Securing futures." />
+      <Seo description="DhanVriksha Financial Services LLP, Akola: income tax returns, GST, audit, mutual funds, insurance, loans and fixed deposits. Growing wealth. Securing futures." />
 
       {/* HERO */}
       <section className="hero">
@@ -119,7 +119,7 @@ export default function Home() {
           <div className="about-home__copy">
             <SectionHead align="left" title={<>About <span className="text-green">DhanVriksha</span></>} />
             <p>
-              At DhanVriksha Financial Services, we believe in building lasting wealth through trusted advice, sound planning and a
+              At {site.name}, we believe in building lasting wealth through trusted advice, sound planning and a
               customer-first approach.
             </p>
             <p>

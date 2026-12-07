@@ -174,7 +174,7 @@ export default function Contact() {
                 </label>
                 <label className="consent">
                   <input type="checkbox" required />
-                  <span>I agree to be contacted by DhanVriksha Financial Services about my enquiry.</span>
+                  <span>I agree to be contacted by DhanVriksha Financial Services LLP about my enquiry.</span>
                 </label>
                 {status.kind === 'error' && <p className="form__error" role="alert">{status.message}</p>}
                 <button type="submit" className="btn btn--green btn--lg" disabled={status.kind === 'sending'}>

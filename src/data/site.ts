@@ -2,14 +2,14 @@
 // Edit here; every page reads from this file.
 
 export const site = {
-  name: 'DhanVriksha Financial Services',
+  name: 'DhanVriksha Financial Services LLP',
   shortName: 'DhanVriksha',
   tagline: 'Growing Wealth. Securing Futures.',
   phones: ['+91 98608 89996', '+91 98234 56722'],
   phoneLinks: ['+919860889996', '+919823456722'],
   // Number used for the WhatsApp button (country code + number, digits only).
   whatsapp: '919860889996',
-  email: 'dhanvrikshafin@gmail.com',
+  email: 'inquiries@dhanvriksha.com',
   address: {
     line1: 'Shop No. G9, Kamla Residency',
     line2: 'Sant Tukaram Hospital Square',
