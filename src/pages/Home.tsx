@@ -18,8 +18,7 @@ import {
   RefreshCcw,
   Building,
 } from 'lucide-react'
-import { CtaBand, SectionHead, Seo } from '../components/common'
-import { SaplingArt } from '../components/HeroArt'
+import { CtaBand, Ornament, SectionHead, Seo } from '../components/common'
 import { services } from '../data/services'
 import { site } from '../data/site'
 
@@ -112,31 +111,22 @@ export default function Home() {
         </ul>
       </section>
 
-      {/* ABOUT */}
+      {/* ABOUT: laid out like the reference. On wide screens the reference band
+          (leaves, gold curves, hands holding a young tree) is the background and the
+          text sits where the reference put it; smaller screens stack text, then picture. */}
       <section className="about-home">
-        <div className="about-home__leaf about-home__leaf--a" aria-hidden />
-        <div className="container about-home__grid">
-          <div className="about-home__copy">
-            <SectionHead align="left" title={<>About <span className="text-green">DhanVriksha</span></>} />
-            <p>
-              At {site.name}, we believe in building lasting wealth through trusted advice, sound planning and a
-              customer-first approach.
-            </p>
-            <p>
-              <em>Dhan</em> means wealth and <em>Vriksha</em> means tree. Like a tree that grows steadily from strong roots, lasting
-              financial security is built with patience, discipline and informed decisions. That is how we work with every family
-              and business we serve.
-            </p>
-            <Link to="/about" className="btn btn--green">
-              Learn More <ArrowRight size={18} aria-hidden />
-            </Link>
-          </div>
-          <div className="about-home__visual">
-            <div className="about-home__frame">
-              <SaplingArt />
-            </div>
-          </div>
+        <div className="about-home__copy">
+          <h2 className="about-home__title">About <span className="text-green">DhanVriksha</span></h2>
+          <Ornament />
+          <p>
+            At {site.name}, we believe in building lasting wealth through trusted advice, innovative solutions and a
+            customer-first approach.
+          </p>
+          <Link to="/about" className="btn btn--green">
+            Learn More <ArrowRight size={18} aria-hidden />
+          </Link>
         </div>
+        <div className="about-home__photo" role="img" aria-label="Hands holding a young tree growing in soil" />
       </section>
 
       {/* SERVICES */}
