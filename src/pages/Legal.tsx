@@ -27,8 +27,6 @@ export function Disclaimer() {
             Calculator results are estimates based on the inputs you enter and assumed rates of return. They are illustrative only, do not
             account for taxes, charges or market changes, and are not a promise or guarantee of returns.
           </p>
-          <h2>Tax information</h2>
-          <p>Tax laws and rates change from time to time. Please consult us for the provisions applicable to your case and year.</p>
           <h2>Contact</h2>
           <p>
             For any questions, write to <a href={`mailto:${site.email}`}>{site.email}</a> or call <a href={`tel:${site.phoneLinks[0]}`}>{site.phones[0]}</a>.

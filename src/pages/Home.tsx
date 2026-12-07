@@ -35,7 +35,7 @@ const reasons = [
   {
     icon: Building,
     title: 'One office, complete support',
-    text: 'Tax, GST, audit, investments, insurance and loans under one roof, so your finances are seen as a whole and not in pieces.',
+    text: 'Investments, insurance, loans and deposits under one roof, so your finances are seen as a whole and not in pieces.',
   },
   {
     icon: MessageSquareText,
@@ -55,7 +55,7 @@ const reasons = [
   {
     icon: RefreshCcw,
     title: 'On time, every time',
-    text: 'We track due dates for returns, renewals and reviews and remind you well before they arrive.',
+    text: 'We track policy renewals, deposit maturities and portfolio reviews and remind you well before they are due.',
   },
   {
     icon: MapPin,
@@ -74,7 +74,7 @@ const steps = [
 export default function Home() {
   return (
     <>
-      <Seo description="DhanVriksha Financial Services LLP, Akola: income tax returns, GST, audit, mutual funds, insurance, loans and fixed deposits. Growing wealth. Securing futures." />
+      <Seo description="DhanVriksha Financial Services LLP, Akola: mutual funds, insurance, loans and fixed deposits. Growing wealth. Securing futures." />
 
       {/* HERO */}
       <section className="hero">
@@ -124,7 +124,7 @@ export default function Home() {
             </p>
             <p>
               <em>Dhan</em> means wealth and <em>Vriksha</em> means tree. Like a tree that grows steadily from strong roots, lasting
-              financial security is built with patience, careful compliance and informed decisions. That is how we work with every family
+              financial security is built with patience, discipline and informed decisions. That is how we work with every family
               and business we serve.
             </p>
             <Link to="/about" className="btn btn--green">
@@ -143,7 +143,7 @@ export default function Home() {
       <section className="section section--tint" id="services">
         <div className="container">
           <SectionHead eyebrow="What we do" title="Our Services">
-            Complete financial services for individuals, families and businesses: from filing your returns to growing and protecting your wealth.
+            Complete financial services for individuals, families and businesses: growing your wealth, protecting your family and financing your goals.
           </SectionHead>
           <ul className="svc-grid">
             {services.map((s) => (
@@ -158,7 +158,7 @@ export default function Home() {
                 </Link>
               </li>
             ))}
-            <li>
+            <li className="svc-grid__wide">
               <Link to="/calculators" className="svc-card svc-card--feature">
                 <span className="svc-card__icon"><Calculator size={28} aria-hidden /></span>
                 <h3 className="svc-card__title">Financial Calculators</h3>

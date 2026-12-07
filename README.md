@@ -1,6 +1,6 @@
 # DhanVriksha Financial Services: Website
 
-Website for DhanVriksha Financial Services LLP, Akola: income tax, GST, audit, mutual funds, insurance, loans and fixed deposits.
+Website for DhanVriksha Financial Services LLP, Akola: mutual funds, insurance, loans and fixed deposits.
 
 Built with React 19, Vite and TypeScript. It builds to a plain static site that can be hosted free on Cloudflare Pages, Netlify or Vercel.
 
@@ -28,7 +28,7 @@ Registrations and office hours appear on the site only once they are filled in. 
 
 ## Pages
 
-`/` home · `/about` · `/services` · `/services/:slug` (income-tax, gst, mutual-funds, insurance, loans, fixed-deposits, audit) · `/calculators/:type` (sip, lumpsum, goal, emi, fd) · `/contact` · `/disclaimer` · `/privacy`
+`/` home · `/about` · `/services` · `/services/:slug` (mutual-funds, insurance, loans, fixed-deposits) · `/calculators/:type` (sip, lumpsum, goal, emi, fd) · `/contact` · `/disclaimer` · `/privacy`
 
 ## Contact form
 

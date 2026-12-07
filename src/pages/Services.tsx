@@ -9,9 +9,9 @@ import NotFound from './NotFound'
 export function ServicesIndex() {
   return (
     <>
-      <Seo title="Our Services" description="Income tax return filing, GST, audit, mutual funds, insurance, loans and fixed deposits in Akola, all from one trusted office." />
+      <Seo title="Our Services" description="Mutual funds, insurance, loans and fixed deposits in Akola, all from one trusted office." />
       <PageHero eyebrow="Our services" title="Complete Financial Services, Under One Roof" crumbs={[{ label: 'Services' }]}>
-        From compliance to wealth creation and protection, choose a service to see what is included and the documents you will need.
+        From growing your wealth to protecting it and financing your goals, choose a service to see what is included and the documents you will need.
       </PageHero>
       <section className="section">
         <div className="container">

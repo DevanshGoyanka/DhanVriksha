@@ -5,6 +5,8 @@ import Logo from './Logo'
 import { site } from '../data/site'
 import { services } from '../data/services'
 
+const isHoverDesktop = () => window.matchMedia('(hover: hover) and (min-width: 1025px)').matches
+
 function TopBar() {
   return (
     <div className="topbar">
@@ -106,14 +108,18 @@ export default function Header() {
               <li
                 ref={dropRef}
                 className={`nav__drop${svcOpen ? ' is-open' : ''}`}
-                onMouseEnter={() => window.matchMedia('(hover: hover) and (min-width: 1025px)').matches && setSvcOpen(true)}
-                onMouseLeave={() => window.matchMedia('(hover: hover) and (min-width: 1025px)').matches && setSvcOpen(false)}
+                onMouseEnter={() => isHoverDesktop() && setSvcOpen(true)}
+                onMouseLeave={() => isHoverDesktop() && setSvcOpen(false)}
               >
                 <button
                   className={`nav__link nav__dropbtn${servicesActive ? ' is-active' : ''}`}
                   aria-expanded={svcOpen}
                   aria-controls="services-menu"
-                  onClick={() => setSvcOpen((v) => !v)}
+                  onClick={() =>
+                    // On hover desktops the menu is already open from hovering, so a click keeps it open
+                    // instead of closing it; touch screens and the mobile menu toggle as usual.
+                    setSvcOpen((v) => (isHoverDesktop() ? true : !v))
+                  }
                 >
                   Our Services <ChevronDown size={16} aria-hidden className="nav__chev" />
                 </button>

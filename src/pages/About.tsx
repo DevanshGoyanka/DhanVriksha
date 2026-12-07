@@ -15,9 +15,9 @@ const values = [
 export default function About() {
   return (
     <>
-      <Seo title="About Us" description={`About ${site.name}, Akola: trusted support for income tax, GST, audit, mutual funds, insurance, loans and fixed deposits.`} />
+      <Seo title="About Us" description={`About ${site.name}, Akola: trusted support for mutual funds, insurance, loans and fixed deposits.`} />
       <PageHero eyebrow="About us" title="Rooted in Trust. Focused on Your Growth." crumbs={[{ label: 'About Us' }]}>
-        A local financial services firm in {site.address.city} helping families and businesses with tax, compliance, investments and protection.
+        A local financial services firm in {site.address.city} helping families and businesses grow, protect and finance their goals.
       </PageHero>
 
       <section className="section">
@@ -29,12 +29,12 @@ export default function About() {
               steady care and time. We believe financial wellbeing grows the same way.
             </p>
             <p>
-              Strong roots are your basics done right: correct tax returns, timely GST compliance, well-kept accounts and adequate insurance.
-              On those roots, your wealth can grow through disciplined saving and investing towards clear goals.
+              Strong roots are your basics done right: adequate insurance for your family, savings kept safe for near-term needs, and
+              borrowing you can comfortably repay. On those roots, your wealth can grow through disciplined investing towards clear goals.
             </p>
             <p>
-              At {site.name}, we bring these together under one roof. Whether you are a salaried employee filing your
-              return, a trader managing GST, a business preparing for an audit, or a family saving for the future, we give you the same care:
+              At {site.name}, we bring these together under one roof. Whether you are starting your first SIP, protecting
+              your family with insurance, planning a home or business loan, or parking savings in a fixed deposit, we give you the same care:
               clear explanations, careful work and timely follow-up.
             </p>
           </div>

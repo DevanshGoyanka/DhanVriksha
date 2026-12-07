@@ -12,7 +12,7 @@ function setMeta(selector: string, value: string) {
 
 /** Updates the default <title> and description tags from index.html for each page. */
 export function Seo({ title, description }: { title?: string; description: string }) {
-  const full = title ? `${title} | ${BASE_TITLE}` : `${BASE_TITLE} | Tax, GST, Investments & Insurance in Akola`
+  const full = title ? `${title} | ${BASE_TITLE}` : `${BASE_TITLE} | Mutual Funds, Insurance, Loans & Fixed Deposits in Akola`
   useEffect(() => {
     document.title = full
     setMeta('meta[name="description"]', description)

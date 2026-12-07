@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react'
-import { Banknote, ClipboardCheck, FileText, Landmark, PiggyBank, Receipt, ShieldCheck } from 'lucide-react'
+import { Banknote, Landmark, PiggyBank, ShieldCheck } from 'lucide-react'
 
 export type Service = {
   slug: string
@@ -19,42 +19,6 @@ export const INSURANCE_DISCLAIMER =
   'Insurance is the subject matter of solicitation. Please read the policy wordings and sales brochure carefully before concluding a sale.'
 
 export const services: Service[] = [
-  {
-    slug: 'income-tax',
-    title: 'Income Tax',
-    icon: FileText,
-    summary: 'Accurate return filing, tax planning and help with notices for individuals and businesses.',
-    intro:
-      'Filing your income tax return correctly and on time keeps you compliant and avoids interest and penalties. We prepare and file your return after checking it against your Form 16, AIS, TIS and Form 26AS, and we explain every figure before it is filed.',
-    offerings: [
-      'Income tax return filing for salaried individuals, professionals and businesses',
-      'Tax planning and choosing between the old and new tax regimes',
-      'Advance tax computation and reminders',
-      'TDS returns and TDS compliance',
-      'Responses to income tax notices and rectification requests',
-      'Capital gains computation for shares, mutual funds and property',
-    ],
-    forWhom: ['Salaried employees and pensioners', 'Doctors, consultants and other professionals', 'Traders, shopkeepers and small businesses', 'NRIs with income in India'],
-    documents: ['PAN and Aadhaar', 'Form 16 / salary slips', 'Bank statements and interest certificates', 'Investment and deduction proofs', 'Previous year return (if available)'],
-  },
-  {
-    slug: 'gst',
-    title: 'GST',
-    icon: Receipt,
-    summary: 'GST registration, monthly and quarterly returns, reconciliation and notice support.',
-    intro:
-      'GST compliance needs regular, careful attention. We handle your registration and returns, reconcile your purchases with the GST portal so you claim the input tax credit you are entitled to, and keep you informed of due dates.',
-    offerings: [
-      'New GST registration, amendments and cancellation',
-      'GSTR-1 and GSTR-3B return filing',
-      'Annual return (GSTR-9) and reconciliation',
-      'Input tax credit reconciliation with GSTR-2B',
-      'E-way bill and e-invoice guidance',
-      'Replies to GST notices',
-    ],
-    forWhom: ['Traders and retailers', 'Manufacturers', 'Service providers and freelancers', 'Businesses starting out and needing registration'],
-    documents: ['PAN and Aadhaar of the proprietor / partners / directors', 'Proof of business address', 'Bank account details', 'Sales and purchase invoices'],
-  },
   {
     slug: 'mutual-funds',
     title: 'Mutual Funds',
@@ -129,23 +93,6 @@ export const services: Service[] = [
     forWhom: ['Conservative savers', 'Senior citizens seeking regular income', 'Families parking funds for a near-term goal'],
     documents: ['PAN and Aadhaar', 'Bank account details', 'Photograph', 'Nominee details'],
     disclaimer: 'Corporate fixed deposits are not covered by deposit insurance. Please check the credit rating and terms of the issuer before investing.',
-  },
-  {
-    slug: 'audit',
-    title: 'Audit',
-    icon: ClipboardCheck,
-    summary: 'Books finalisation and audit support so your accounts are accurate, complete and compliant.',
-    intro:
-      'Well-kept accounts make audits smooth and decisions easier. We help businesses keep their books up to date, finalise accounts at year end and prepare the records and schedules needed for audits.',
-    offerings: [
-      'Bookkeeping and accounts finalisation',
-      'Tax audit support',
-      'Statutory audit support',
-      'Internal and stock audit',
-      'Preparation of financial statements',
-    ],
-    forWhom: ['Proprietorships and partnership firms', 'Private limited companies', 'Trusts and societies'],
-    documents: ['Books of accounts / Tally data', 'Bank statements', 'Sales and purchase registers', 'GST and TDS returns filed during the year'],
   },
 ]
 

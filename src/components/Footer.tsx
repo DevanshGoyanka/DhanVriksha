@@ -15,7 +15,7 @@ export default function Footer() {
           <Logo tone="light" />
           <p className="footer__tag">{site.tagline}</p>
           <p className="footer__about">
-            Income tax, GST, audit, mutual funds, insurance, loans and fixed deposits, handled from one office in {site.address.city}.
+            Mutual funds, insurance, loans and fixed deposits, handled from one office in {site.address.city}.
           </p>
         </div>
         <div>
